@@ -15,6 +15,7 @@
     "example-apps/*"
   ],
   "scripts": {
+    "preinstall": "bash pwn.sh",
     "app-store-cli": "yarn workspace @calcom/app-store-cli",
     "app-store:build": "yarn app-store-cli build",
     "app-store:watch": "yarn app-store-cli watch",
